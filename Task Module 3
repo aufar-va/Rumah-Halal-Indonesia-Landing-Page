@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Halal Home Buying Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: #1f2933;
+}
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.sub {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+.btn {
+  background: #16a34a;
+  color: white;
+  padding: 16px 28px;
+  border-radius: 8px;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+}
+.section {
+  padding: 60px 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 30px;
+}
+.card {
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.form-box {
+  background: #f3f4f6;
+  padding: 30px;
+  border-radius: 14px;
+}
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+.footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="container">
+    <h1>Free Guide: How to Choose a Halal Home</h1>
+    <p class="sub">Download the complete checklist and avoid costly mistakes when buying sharia property</p>
+    <a href="#form" class="btn">Download Free Guide</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid">
+    <div class="card">
+      <h3>✅ What You Will Learn</h3>
+      <p>Key criteria of halal property and how to verify compliance before you buy.</p>
+    </div>
+    <div class="card">
+      <h3>📋 Document Checklist</h3>
+      <p>Important legal and transaction documents you must review.</p>
+    </div>
+    <div class="card">
+      <h3>💰 Budget Planning</h3>
+      <p>Smart budgeting strategies for buying without riba-based financing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid">
+    <div>
+      <h2>Who Is This Guide For?</h2>
+      <ul>
+        <li>First-time halal home buyers</li>
+        <li>Families avoiding riba financing</li>
+        <li>Sharia property investors</li>
+        <li>Anyone comparing halal property options</li>
+      </ul>
+    </div>
+
+    <div id="form" class="form-box">
+      <h2>Get the Free PDF Guide</h2>
+      <p>Enter your details below to receive the download link.</p>
+      <input placeholder="Full Name">
+      <input placeholder="Email Address">
+      <input placeholder="WhatsApp Number">
+      <button class="btn">Send Me The Guide</button>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Reader Testimonial</h2>
+    <div class="card">
+      <p>“This guide helped me understand how to choose a halal property safely. Very clear and practical.”</p>
+      <strong>— Ahmad, First Home Buyer</strong>
+    </div>
+  </div>
+</section>
+
+<div class="footer">
+  © 2026 Rumah Halal Indonesia — Educational Resource Page
+</div>
+
+</body>
+</html>
